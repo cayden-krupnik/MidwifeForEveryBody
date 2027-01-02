@@ -20,13 +20,12 @@ div.hero_photo > h1 {
 }
 div.hero_photo > img {
     position: absolute;
-    top: -50%;
-    right: -40%;
+    right: -10%;
+    height: 150%;
     mask-image: radial-gradient(black 60%, transparent 40%);
-    width: 100%;
     aspect-ratio: 1 / 1;
-    object-fit: cover;
-    object-position: -1100px 0px; /* use to reposition hero photo */
+    object-fit: none;
+    object-position: 60% 0;
 }
 
 div.body {
