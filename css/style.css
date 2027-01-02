@@ -32,6 +32,7 @@
     position: absolute;
     left: 15%;
     height: 95%;
+    aspect-ratio: 1/1;
     scale: 1;
     cursor: pointer;
 }
